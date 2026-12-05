@@ -1,0 +1,6 @@
+ sudo apt update
+    sudo apt install -y python3-pip python3-venv python3-opencv python3-numpy libgl1 libglib2.0-0 v4l-utils
+    mkdir -p ~/StudyAI && cd ~/StudyAI
+    python3 -m venv --system-site-packages .venv
+    source .venv/bin/activate
+    python -m pip install --no-deps ultralytics
